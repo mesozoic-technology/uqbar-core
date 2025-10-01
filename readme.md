@@ -348,3 +348,5 @@ For example, the `zigs` contract that governs the base rollup tokens is a `pact`
 
 A segment of chain-state within the Uqbar rollup.
 A `%sequencer` runs a `town`, receiving transactions from users, executing them, and then sending the updated state to the `%rollup`.
+
+---
